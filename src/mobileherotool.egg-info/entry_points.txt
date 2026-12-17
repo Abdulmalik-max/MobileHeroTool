@@ -1,0 +1,2 @@
+[console_scripts]
+mobileherotool = mobileherotool.main_entry:run

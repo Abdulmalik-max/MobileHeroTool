@@ -1,0 +1,814 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": "2026-12-01",
+  "manufacturers": [
+    {
+      "manufacturer": "Samsung",
+      "slug": "samsung",
+      "official_support_url": "https://www.samsung.com/support/",
+      "official_account_recovery_url": "https://account.samsung.com/",
+      "regional_service_directory": {
+        "Global": "https://www.samsung.com/support/service-center/",
+        "US": "https://www.samsung.com/us/support/service/",
+        "MENA": "https://www.samsung.com/ae/support/service-center/"
+      },
+      "google_frp_guidance": {
+        "en": "Use official Google Account Recovery or contact the previous owner to remove the device from their Google account. Authorized Samsung service centers require proof of purchase.",
+        "ar": "استخدم الاسترداد الرسمي لحساب جوجل أو اطلب من المالك السابق إزالة الجهاز. تتطلب مراكز صيانة سامسونج المعتمدة إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Sign out of Samsung Account via Settings or account.samsung.com. Official assistance requires original purchase invoice and ID.",
+        "ar": "قم بتسجيل الخروج من حساب سامسونج عبر الإعدادات أو account.samsung.com. تتطلب المساعدة الرسمية فاتورة الشراء الأصلية والهوية."
+      },
+      "enterprise_management_guidance": {
+        "en": "Knox Mobile Enrollment / Knox Guard locks must be released by the managing enterprise IT administrator or financing provider.",
+        "ar": "يجب تحرير أقفال Knox Mobile Enrollment / Knox Guard بواسطة مسؤول تقنية المعلومات للمؤسسة أو جهة التمويل."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Original retail invoice with IMEI/serial", "Government-issued photo ID"],
+        "ar": ["فاتورة الشراء الأصلية تتضمن رقم IMEI/التسلسلي", "هوية رسمية سارية"]
+      },
+      "warranty_information": {
+        "en": "Verify warranty coverage and service eligibility on samsung.com/support using your serial/IMEI.",
+        "ar": "تحقق من تغطية الضمان وأهلية الصيانة عبر samsung.com/support باستخدام الرقم التسلسلي/IMEI."
+      },
+      "recovery_documentation": {
+        "en": "Official Samsung Account & Find My Mobile documentation on samsung.com/support.",
+        "ar": "وثائق حساب سامسونج وخدمة Find My Mobile الرسمية على samsung.com/support."
+      },
+      "source_url": "https://www.samsung.com/support/",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "Xiaomi",
+      "slug": "xiaomi",
+      "official_support_url": "https://www.mi.com/global/support/",
+      "official_account_recovery_url": "https://account.xiaomi.com/",
+      "regional_service_directory": {
+        "Global": "https://www.mi.com/global/service/repair/",
+        "MENA": "https://www.mi.com/ae/service/repair/"
+      },
+      "google_frp_guidance": {
+        "en": "Coordinate with the previous owner via Google Account Recovery (accounts.google.com/signin/recovery) or visit an authorized Xiaomi service center with proof of purchase.",
+        "ar": "تواصل مع المالك السابق عبر الاسترداد الرسمي لحساب جوجل أو راجع مركز صيانة شاومي المعتمد مع إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Mi Account Activation Lock must be unlocked by the original Mi Account holder at i.mi.com or through Xiaomi's official ownership appeal.",
+        "ar": "يجب فتح قفل تنشيط Mi Account بواسطة مالك الحساب الأصلي عبر i.mi.com أو طلب الملكية الرسمي من شاومي."
+      },
+      "enterprise_management_guidance": {
+        "en": "Corporate/MDM-enrolled Xiaomi devices must be released by the organization's IT administrator.",
+        "ar": "يجب تحرير أجهزة شاومي المسجلة في إدارة المؤسسات MDM بواسطة مسؤول تقنية المعلومات في المؤسسة."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Official purchase receipt with IMEI", "Government ID", "Original box (if available)"],
+        "ar": ["إيصال شراء رسمي يتضمن IMEI", "بطاقة هوية", "العلبة الأصلية إن وجدت"]
+      },
+      "warranty_information": {
+        "en": "Check Xiaomi warranty status via mi.com/global/verify.",
+        "ar": "تحقق من حالة ضمان شاومي عبر mi.com/global/verify."
+      },
+      "recovery_documentation": {
+        "en": "Xiaomi Account help center at account.xiaomi.com.",
+        "ar": "مركز مساعدة حساب شاومي على account.xiaomi.com."
+      },
+      "source_url": "https://www.mi.com/global/support/",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "Redmi",
+      "slug": "redmi",
+      "official_support_url": "https://www.mi.com/global/support/",
+      "official_account_recovery_url": "https://account.xiaomi.com/",
+      "regional_service_directory": {
+        "Global": "https://www.mi.com/global/service/repair/"
+      },
+      "google_frp_guidance": {
+        "en": "Follow Google Account Recovery with the previous owner or present proof of purchase to an authorized Xiaomi/Redmi service center.",
+        "ar": "اتبع خطوات استرداد حساب جوجل مع المالك السابق أو قدّم إثبات الشراء لمركز صيانة شاومي/ريدمي المعتمد."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Managed via Xiaomi Mi Account (account.xiaomi.com / i.mi.com).",
+        "ar": "يُدار عبر حساب شاومي Mi Account (account.xiaomi.com / i.mi.com)."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise-managed Redmi devices require IT admin release.",
+        "ar": "تتطلب أجهزة ريدمي المدارة مؤسسياً تحريراً من مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Original invoice with IMEI", "Government ID"],
+        "ar": ["فاتورة أصلية تتضمن IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Covered under Xiaomi regional warranty policy.",
+        "ar": "مشمول بسياسة الضمان الإقليمية لشركة شاومي."
+      },
+      "recovery_documentation": {
+        "en": "Xiaomi/Redmi official support portal at mi.com/global/support.",
+        "ar": "بوابة الدعم الرسمية لشاومي/ريدمي على mi.com/global/support."
+      },
+      "source_url": "https://www.mi.com/global/support/",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "POCO",
+      "slug": "poco",
+      "official_support_url": "https://www.po.co/global/support/",
+      "official_account_recovery_url": "https://account.xiaomi.com/",
+      "regional_service_directory": {
+        "Global": "https://www.mi.com/global/service/repair/"
+      },
+      "google_frp_guidance": {
+        "en": "Follow official Google Account Recovery with the seller or authorized POCO/Xiaomi service verification.",
+        "ar": "اتبع استرداد حساب جوجل الرسمي مع البائع أو التحقق في مركز صيانة POCO/شاومي المعتمد."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Uses Xiaomi Mi Account (account.xiaomi.com).",
+        "ar": "يستخدم حساب شاومي Mi Account (account.xiaomi.com)."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise MDM locks require IT administrator release.",
+        "ar": "تتطلب أقفال MDM تحريراً من مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Purchase receipt with IMEI", "Government ID"],
+        "ar": ["إيصال شراء يتضمن IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Serviced through authorized Xiaomi/POCO centers.",
+        "ar": "يُخدم عبر مراكز شاومي/POCO المعتمدة."
+      },
+      "recovery_documentation": {
+        "en": "POCO support portal at po.co/global/support.",
+        "ar": "بوابة دعم POCO على po.co/global/support."
+      },
+      "source_url": "https://www.po.co/global/support/",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "Google Pixel",
+      "slug": "google-pixel",
+      "official_support_url": "https://support.google.com/pixelphone/",
+      "official_account_recovery_url": "https://accounts.google.com/signin/recovery",
+      "regional_service_directory": {
+        "Global": "https://support.google.com/pixelphone/answer/10227672"
+      },
+      "google_frp_guidance": {
+        "en": "Only the previous Google account holder can recover or remove the account via myaccount.google.com/device-activity or accounts.google.com/signin/recovery.",
+        "ar": "يمكن لمالك حساب جوجل السابق فقط استعادة الحساب أو إزالته عبر myaccount.google.com/device-activity أو accounts.google.com/signin/recovery."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Google Pixel uses Google Account FRP; there is no separate OEM cloud account.",
+        "ar": "تستخدم أجهزة Google Pixel حماية Google FRP ولا يوجد حساب سحابي منفصل للشركة."
+      },
+      "enterprise_management_guidance": {
+        "en": "Zero-Touch / Android Enterprise enrollment must be released by the organization's IT admin.",
+        "ar": "يجب تحرير تسجيل Zero-Touch / Android Enterprise من قبل مسؤول تقنية المعلومات في المؤسسة."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Original Google Store or authorized retailer receipt with IMEI"],
+        "ar": ["إيصال الشراء الأصلي من متجر جوجل أو بائع معتمد يتضمن IMEI"]
+      },
+      "warranty_information": {
+        "en": "Check Pixel warranty status at store.google.com/repair.",
+        "ar": "تحقق من حالة ضمان Pixel عبر store.google.com/repair."
+      },
+      "recovery_documentation": {
+        "en": "Official Pixel Help Center: support.google.com/pixelphone.",
+        "ar": "مركز مساعدة Pixel الرسمي: support.google.com/pixelphone."
+      },
+      "source_url": "https://support.google.com/pixelphone/",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "Huawei",
+      "slug": "huawei",
+      "official_support_url": "https://consumer.huawei.com/en/support/",
+      "official_account_recovery_url": "https://id1.cloud.huawei.com/",
+      "regional_service_directory": {
+        "Global": "https://consumer.huawei.com/en/support/service-center/"
+      },
+      "google_frp_guidance": {
+        "en": "For GMS-enabled Huawei models, use Google Account Recovery with the previous owner or visit an authorized Huawei service center.",
+        "ar": "للأجهزة الداعمة لخدمات جوجل، استخدم استرداد حساب جوجل مع المالك السابق أو راجع مركز صيانة هواوي المعتمد."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Huawei ID Activation Lock requires the original Huawei ID credentials or official proof-of-purchase verification at a Huawei Service Center.",
+        "ar": "يتطلب قفل تنشيط Huawei ID بيانات الحساب الأصلي أو التحقق الرسمي من إثبات الشراء في مركز صيانة هواوي."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise MDM locks require IT administrator release.",
+        "ar": "تتطلب أقفال MDM تحريراً من مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Original invoice with IMEI/SN", "Government ID"],
+        "ar": ["فاتورة أصلية تتضمن IMEI/SN", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Check Huawei warranty at consumer.huawei.com/en/support/warranty-query/.",
+        "ar": "تحقق من ضمان هواوي عبر consumer.huawei.com/en/support/warranty-query/."
+      },
+      "recovery_documentation": {
+        "en": "Huawei Consumer Support: consumer.huawei.com/en/support/.",
+        "ar": "دعم هواوي الرسمي: consumer.huawei.com/en/support/."
+      },
+      "source_url": "https://consumer.huawei.com/en/support/",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "Honor",
+      "slug": "honor",
+      "official_support_url": "https://www.honor.com/global/support/",
+      "official_account_recovery_url": "https://www.honor.com/global/support/",
+      "regional_service_directory": {
+        "Global": "https://www.honor.com/global/support/service-centers/"
+      },
+      "google_frp_guidance": {
+        "en": "Use official Google Account Recovery with the previous owner or contact an authorized Honor service center.",
+        "ar": "استخدم استرداد حساب جوجل الرسمي مع المالك السابق أو تواصل مع مركز صيانة هونر المعتمد."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Honor ID / Find Device locks require original account removal or official proof of purchase.",
+        "ar": "تتطلب أقفال Honor ID إزالة الحساب الأصلي أو تقديم إثبات شراء رسمي."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise MDM locks must be released by the managing IT administrator.",
+        "ar": "يجب تحرير أقفال MDM بواسطة مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Original purchase invoice", "Government ID"],
+        "ar": ["فاتورة الشراء الأصلية", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Check Honor warranty via honor.com/global/support/warranty-query/.",
+        "ar": "تحقق من ضمان هونر عبر honor.com/global/support/warranty-query/."
+      },
+      "recovery_documentation": {
+        "en": "Honor Global Support: honor.com/global/support/.",
+        "ar": "دعم هونر العالمي: honor.com/global/support/."
+      },
+      "source_url": "https://www.honor.com/global/support/",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "OPPO",
+      "slug": "oppo",
+      "official_support_url": "https://support.oppo.com/",
+      "official_account_recovery_url": "https://id.heytap.com/",
+      "regional_service_directory": {
+        "Global": "https://support.oppo.com/en/service-center/"
+      },
+      "google_frp_guidance": {
+        "en": "Use Google Account Recovery with the previous owner or visit an official OPPO Service Center with proof of purchase.",
+        "ar": "استخدم استرداد حساب جوجل مع المالك السابق أو راجع مركز صيانة OPPO الرسمي مع إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "HeyTap / OPPO Cloud account locks require original owner sign-out or authorized service verification.",
+        "ar": "تتطلب أقفال حساب HeyTap تسجيل خروج المالك الأصلي أو التحقق في مركز الصيانة المعتمد."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise MDM locks require IT administrator release.",
+        "ar": "تتطلب أقفال MDM تحريراً من مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Original receipt with IMEI", "Government ID"],
+        "ar": ["إيصال أصلي يتضمن IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Check OPPO warranty at support.oppo.com.",
+        "ar": "تحقق من ضمان OPPO على support.oppo.com."
+      },
+      "recovery_documentation": {
+        "en": "OPPO Official Support: support.oppo.com.",
+        "ar": "الدعم الرسمي لـ OPPO: support.oppo.com."
+      },
+      "source_url": "https://support.oppo.com/",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "Realme",
+      "slug": "realme",
+      "official_support_url": "https://www.realme.com/global/support",
+      "official_account_recovery_url": "https://id.heytap.com/",
+      "regional_service_directory": {
+        "Global": "https://www.realme.com/global/support/services"
+      },
+      "google_frp_guidance": {
+        "en": "Coordinate with the seller via Google Account Recovery or visit an authorized Realme service center.",
+        "ar": "نسّق مع البائع عبر استرداد حساب جوجل أو راجع مركز صيانة Realme المعتمد."
+      },
+      "oem_account_lock_guidance": {
+        "en": "HeyTap / Realme account locks require original owner removal or official service verification.",
+        "ar": "تتطلب أقفال حساب HeyTap / Realme إزالة الحساب من المالك الأصلي أو التحقق الرسمي."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise MDM locks require IT administrator release.",
+        "ar": "تتطلب أقفال MDM تحريراً من مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Purchase invoice with IMEI", "Government ID"],
+        "ar": ["فاتورة شراء تتضمن IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Verify warranty via realme.com/global/support.",
+        "ar": "تحقق من الضمان عبر realme.com/global/support."
+      },
+      "recovery_documentation": {
+        "en": "Realme Support: realme.com/global/support.",
+        "ar": "دعم Realme: realme.com/global/support."
+      },
+      "source_url": "https://www.realme.com/global/support",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "Vivo",
+      "slug": "vivo",
+      "official_support_url": "https://www.vivo.com/en/support",
+      "official_account_recovery_url": "https://passport.vivo.com/",
+      "regional_service_directory": {
+        "Global": "https://www.vivo.com/en/support/service-center"
+      },
+      "google_frp_guidance": {
+        "en": "Use Google Account Recovery with the previous owner or visit an authorized Vivo service center with proof of purchase.",
+        "ar": "استخدم استرداد حساب جوجل مع المالك السابق أو راجع مركز صيانة Vivo المعتمد مع إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Vivo Account locks require original owner sign-out at passport.vivo.com or official service center verification.",
+        "ar": "تتطلب أقفال حساب Vivo تسجيل الخروج عبر passport.vivo.com أو التحقق الرسمي في مركز الصيانة."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise MDM locks require IT administrator release.",
+        "ar": "تتطلب أقفال MDM تحريراً من مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Original invoice with IMEI", "Government ID"],
+        "ar": ["فاتورة أصلية تتضمن IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Check Vivo warranty at vivo.com/en/support/IMEI.",
+        "ar": "تحقق من ضمان Vivo عبر vivo.com/en/support/IMEI."
+      },
+      "recovery_documentation": {
+        "en": "Vivo Official Support: vivo.com/en/support.",
+        "ar": "الدعم الرسمي لـ Vivo: vivo.com/en/support."
+      },
+      "source_url": "https://www.vivo.com/en/support",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "OnePlus",
+      "slug": "oneplus",
+      "official_support_url": "https://service.oneplus.com/",
+      "official_account_recovery_url": "https://id.heytap.com/",
+      "regional_service_directory": {
+        "Global": "https://service.oneplus.com/"
+      },
+      "google_frp_guidance": {
+        "en": "Use Google Account Recovery with the previous owner or contact OnePlus Support with proof of purchase.",
+        "ar": "استخدم استرداد حساب جوجل مع المالك السابق أو تواصل مع دعم OnePlus مع إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Remove OnePlus/HeyTap account in Settings before reset.",
+        "ar": "قم بإزالة حساب OnePlus/HeyTap من الإعدادات قبل إعادة الضبط."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise MDM locks require IT administrator release.",
+        "ar": "تتطلب أقفال MDM تحريراً من مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Order invoice with IMEI", "Government ID"],
+        "ar": ["فاتورة الطلب تتضمن IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Check OnePlus warranty at service.oneplus.com.",
+        "ar": "تحقق من ضمان OnePlus عبر service.oneplus.com."
+      },
+      "recovery_documentation": {
+        "en": "OnePlus Support: service.oneplus.com.",
+        "ar": "دعم OnePlus: service.oneplus.com."
+      },
+      "source_url": "https://service.oneplus.com/",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "Motorola",
+      "slug": "motorola",
+      "official_support_url": "https://en-us.support.motorola.com/",
+      "official_account_recovery_url": "https://accounts.google.com/signin/recovery",
+      "regional_service_directory": {
+        "Global": "https://en-us.support.motorola.com/app/repair-faqs"
+      },
+      "google_frp_guidance": {
+        "en": "Use Google Account Recovery with the previous owner or contact Motorola Support with proof of purchase.",
+        "ar": "استخدم استرداد حساب جوجل مع المالك السابق أو تواصل مع دعم موتورولا مع إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Motorola relies on standard Android Google FRP; remove Google account in Settings before reset.",
+        "ar": "تعتمد موتورولا على حماية Google FRP القياسية؛ أزل حساب جوجل من الإعدادات قبل إعادة الضبط."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise MDM / Moto ThinkShield locks require IT administrator release.",
+        "ar": "تتطلب أقفال MDM / ThinkShield تحريراً من مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Retail receipt with IMEI", "Government ID"],
+        "ar": ["إيصال شراء يتضمن IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Verify Motorola warranty at motorola.com/us/support.",
+        "ar": "تحقق من ضمان موتورولا عبر بوابة الدعم الرسمية."
+      },
+      "recovery_documentation": {
+        "en": "Motorola Support Portal: en-us.support.motorola.com.",
+        "ar": "بوابة دعم موتورولا: en-us.support.motorola.com."
+      },
+      "source_url": "https://en-us.support.motorola.com/",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "Nokia/HMD",
+      "slug": "nokia-hmd",
+      "official_support_url": "https://www.hmd.com/en_int/support",
+      "official_account_recovery_url": "https://accounts.google.com/signin/recovery",
+      "regional_service_directory": {
+        "Global": "https://www.hmd.com/en_int/support/repair"
+      },
+      "google_frp_guidance": {
+        "en": "Use official Google Account Recovery with the seller or contact HMD Support with proof of purchase.",
+        "ar": "استخدم استرداد حساب جوجل الرسمي مع البائع أو تواصل مع دعم HMD مع إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Nokia/HMD Android devices use standard Google FRP.",
+        "ar": "تستخدم أجهزة نوكيا/HMD حماية Google FRP القياسية."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise Zero-Touch / MDM locks require IT administrator release.",
+        "ar": "تتطلب أقفال Zero-Touch / MDM تحريراً من مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Original invoice with IMEI"],
+        "ar": ["فاتورة أصلية تتضمن IMEI"]
+      },
+      "warranty_information": {
+        "en": "Check warranty at hmd.com/en_int/support.",
+        "ar": "تحقق من الضمان عبر hmd.com/en_int/support."
+      },
+      "recovery_documentation": {
+        "en": "HMD Support: hmd.com/en_int/support.",
+        "ar": "دعم HMD: hmd.com/en_int/support."
+      },
+      "source_url": "https://www.hmd.com/en_int/support",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "Tecno",
+      "slug": "tecno",
+      "official_support_url": "https://www.tecno-mobile.com/support/",
+      "official_account_recovery_url": "https://accounts.google.com/signin/recovery",
+      "regional_service_directory": {
+        "Global": "https://www.carlcare.com/"
+      },
+      "google_frp_guidance": {
+        "en": "Use Google Account Recovery with the seller or visit an authorized Carlcare service center with proof of purchase.",
+        "ar": "استخدم استرداد حساب جوجل مع البائع أو راجع مركز Carlcare المعتمد مع إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Remove Google and Tecno ID accounts in Settings before reset.",
+        "ar": "أزل حساب جوجل وحساب Tecno من الإعدادات قبل إعادة الضبط."
+      },
+      "enterprise_management_guidance": {
+        "en": "Finance/MDM locks require release by the financing provider or IT admin.",
+        "ar": "تتطلب أقفال التمويل/MDM تحريراً من جهة التمويل أو مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Purchase receipt with IMEI", "Government ID"],
+        "ar": ["إيصال شراء يتضمن IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Serviced via Carlcare (carlcare.com).",
+        "ar": "يُخدم عبر مراكز Carlcare (carlcare.com)."
+      },
+      "recovery_documentation": {
+        "en": "Tecno Support & Carlcare portal.",
+        "ar": "دعم Tecno وبوابة Carlcare."
+      },
+      "source_url": "https://www.tecno-mobile.com/support/",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "Infinix",
+      "slug": "infinix",
+      "official_support_url": "https://www.infinixmobility.com/support",
+      "official_account_recovery_url": "https://accounts.google.com/signin/recovery",
+      "regional_service_directory": {
+        "Global": "https://www.carlcare.com/"
+      },
+      "google_frp_guidance": {
+        "en": "Use Google Account Recovery with the previous owner or visit Carlcare with proof of purchase.",
+        "ar": "استخدم استرداد حساب جوجل مع المالك السابق أو راجع Carlcare مع إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Remove Google and XOS accounts in Settings before factory reset.",
+        "ar": "أزل حساب جوجل وحساب XOS من الإعدادات قبل إعادة الضبط."
+      },
+      "enterprise_management_guidance": {
+        "en": "Finance/MDM locks require provider or IT admin release.",
+        "ar": "تتطلب أقفال التمويل/MDM تحريراً من المزود أو مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Purchase receipt with IMEI", "Government ID"],
+        "ar": ["إيصال شراء يتضمن IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Serviced via Carlcare (carlcare.com).",
+        "ar": "يُخدم عبر مراكز Carlcare (carlcare.com)."
+      },
+      "recovery_documentation": {
+        "en": "Infinix Support & Carlcare portal.",
+        "ar": "دعم Infinix وبوابة Carlcare."
+      },
+      "source_url": "https://www.infinixmobility.com/support",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "itel",
+      "slug": "itel",
+      "official_support_url": "https://www.itel-life.com/support",
+      "official_account_recovery_url": "https://accounts.google.com/signin/recovery",
+      "regional_service_directory": {
+        "Global": "https://www.carlcare.com/"
+      },
+      "google_frp_guidance": {
+        "en": "Use Google Account Recovery with the seller or visit an authorized Carlcare center with proof of purchase.",
+        "ar": "استخدم استرداد حساب جوجل مع البائع أو راجع مركز Carlcare المعتمد مع إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Uses standard Google FRP; remove Google account in Settings before reset.",
+        "ar": "يستخدم حماية Google FRP القياسية؛ أزل حساب جوجل من الإعدادات قبل إعادة الضبط."
+      },
+      "enterprise_management_guidance": {
+        "en": "Finance/MDM locks require provider or IT admin release.",
+        "ar": "تتطلب أقفال التمويل/MDM تحريراً من المزود أو مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Purchase receipt with IMEI", "Government ID"],
+        "ar": ["إيصال شراء يتضمن IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Serviced via Carlcare (carlcare.com).",
+        "ar": "يُخدم عبر مراكز Carlcare (carlcare.com)."
+      },
+      "recovery_documentation": {
+        "en": "itel Support & Carlcare portal.",
+        "ar": "دعم itel وبوابة Carlcare."
+      },
+      "source_url": "https://www.itel-life.com/support",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "Lenovo",
+      "slug": "lenovo",
+      "official_support_url": "https://support.lenovo.com/",
+      "official_account_recovery_url": "https://accounts.google.com/signin/recovery",
+      "regional_service_directory": {
+        "Global": "https://pcsupport.lenovo.com/serviceprovider"
+      },
+      "google_frp_guidance": {
+        "en": "Use Google Account Recovery with the previous owner or contact Lenovo Support with proof of purchase.",
+        "ar": "استخدم استرداد حساب جوجل مع المالك السابق أو تواصل مع دعم لينوفو مع إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Remove Google account in Settings before factory reset.",
+        "ar": "أزل حساب جوجل من الإعدادات قبل إعادة الضبط."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise MDM locks require IT administrator release.",
+        "ar": "تتطلب أقفال MDM تحريراً من مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Invoice with serial/IMEI", "Government ID"],
+        "ar": ["فاتورة تتضمن الرقم التسلسلي/IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Check warranty at support.lenovo.com.",
+        "ar": "تحقق من الضمان عبر support.lenovo.com."
+      },
+      "recovery_documentation": {
+        "en": "Lenovo Support: support.lenovo.com.",
+        "ar": "دعم لينوفو: support.lenovo.com."
+      },
+      "source_url": "https://support.lenovo.com/",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "ZTE",
+      "slug": "zte",
+      "official_support_url": "https://www.ztedevices.com/en/support/",
+      "official_account_recovery_url": "https://accounts.google.com/signin/recovery",
+      "regional_service_directory": {
+        "Global": "https://www.ztedevices.com/en/support/"
+      },
+      "google_frp_guidance": {
+        "en": "Use Google Account Recovery with the previous owner or contact ZTE Support with proof of purchase.",
+        "ar": "استخدم استرداد حساب جوجل مع المالك السابق أو تواصل مع دعم ZTE مع إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Remove Google account in Settings before factory reset.",
+        "ar": "أزل حساب جوجل من الإعدادات قبل إعادة الضبط."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise/carrier locks require IT admin or carrier release.",
+        "ar": "تتطلب أقفال المؤسسات/شركات الاتصالات تحريراً من المسؤول أو شركة الاتصالات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Original invoice with IMEI", "Government ID"],
+        "ar": ["فاتورة أصلية تتضمن IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Check ZTE support at ztedevices.com/en/support/.",
+        "ar": "تحقق من دعم ZTE عبر ztedevices.com/en/support/."
+      },
+      "recovery_documentation": {
+        "en": "ZTE Devices Support: ztedevices.com/en/support/.",
+        "ar": "دعم أجهزة ZTE: ztedevices.com/en/support/."
+      },
+      "source_url": "https://www.ztedevices.com/en/support/",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "Nubia",
+      "slug": "nubia",
+      "official_support_url": "https://intl.nubia.com/pages/support",
+      "official_account_recovery_url": "https://accounts.google.com/signin/recovery",
+      "regional_service_directory": {
+        "Global": "https://intl.nubia.com/pages/support"
+      },
+      "google_frp_guidance": {
+        "en": "Use Google Account Recovery with the previous owner or contact Nubia Support with proof of purchase.",
+        "ar": "استخدم استرداد حساب جوجل مع المالك السابق أو تواصل مع دعم Nubia مع إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Remove Google and Nubia accounts in Settings before factory reset.",
+        "ar": "أزل حساب جوجل وحساب Nubia من الإعدادات قبل إعادة الضبط."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise MDM locks require IT administrator release.",
+        "ar": "تتطلب أقفال MDM تحريراً من مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Purchase invoice with IMEI", "Government ID"],
+        "ar": ["فاتورة شراء تتضمن IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Check Nubia warranty at intl.nubia.com/pages/support.",
+        "ar": "تحقق من ضمان Nubia عبر intl.nubia.com/pages/support."
+      },
+      "recovery_documentation": {
+        "en": "Nubia Support: intl.nubia.com/pages/support.",
+        "ar": "دعم Nubia: intl.nubia.com/pages/support."
+      },
+      "source_url": "https://intl.nubia.com/pages/support",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "Sony",
+      "slug": "sony",
+      "official_support_url": "https://www.sony.com/electronics/support/mobile-phones-tablets-mobile-phones",
+      "official_account_recovery_url": "https://accounts.google.com/signin/recovery",
+      "regional_service_directory": {
+        "Global": "https://www.sony.com/electronics/support"
+      },
+      "google_frp_guidance": {
+        "en": "Use Google Account Recovery with the previous owner or contact Sony Mobile Support with proof of purchase.",
+        "ar": "استخدم استرداد حساب جوجل مع المالك السابق أو تواصل مع دعم سوني مع إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Xperia devices use Google FRP (my Xperia protection retired on modern Android).",
+        "ar": "تستخدم أجهزة Xperia حماية Google FRP القياسية."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise MDM locks require IT administrator release.",
+        "ar": "تتطلب أقفال MDM تحريراً من مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Original invoice with IMEI", "Government ID"],
+        "ar": ["فاتورة أصلية تتضمن IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Check Sony Xperia warranty at sony.com/electronics/support.",
+        "ar": "تحقق من ضمان سوني عبر sony.com/electronics/support."
+      },
+      "recovery_documentation": {
+        "en": "Sony Xperia Support Portal.",
+        "ar": "بوابة دعم سوني Xperia."
+      },
+      "source_url": "https://www.sony.com/electronics/support/mobile-phones-tablets-mobile-phones",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "ASUS",
+      "slug": "asus",
+      "official_support_url": "https://www.asus.com/support/",
+      "official_account_recovery_url": "https://accounts.google.com/signin/recovery",
+      "regional_service_directory": {
+        "Global": "https://www.asus.com/support/service-center"
+      },
+      "google_frp_guidance": {
+        "en": "Use Google Account Recovery with the previous owner or contact ASUS Support with proof of purchase.",
+        "ar": "استخدم استرداد حساب جوجل مع المالك السابق أو تواصل مع دعم ASUS مع إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Remove Google and ASUS accounts in Settings before factory reset.",
+        "ar": "أزل حساب جوجل وحساب ASUS من الإعدادات قبل إعادة الضبط."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise MDM locks require IT administrator release.",
+        "ar": "تتطلب أقفال MDM تحريراً من مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Original purchase invoice with SN/IMEI", "Government ID"],
+        "ar": ["فاتورة شراء أصلية تتضمن SN/IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Check ASUS warranty at asus.com/support/.",
+        "ar": "تحقق من ضمان ASUS عبر asus.com/support/."
+      },
+      "recovery_documentation": {
+        "en": "ASUS Support Center: asus.com/support/.",
+        "ar": "مركز دعم ASUS: asus.com/support/."
+      },
+      "source_url": "https://www.asus.com/support/",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "Nothing",
+      "slug": "nothing",
+      "official_support_url": "https://support.nothing.tech/",
+      "official_account_recovery_url": "https://accounts.google.com/signin/recovery",
+      "regional_service_directory": {
+        "Global": "https://support.nothing.tech/"
+      },
+      "google_frp_guidance": {
+        "en": "Use Google Account Recovery with the previous owner or contact Nothing Support with proof of purchase.",
+        "ar": "استخدم استرداد حساب جوجل مع المالك السابق أو تواصل مع دعم Nothing مع إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Nothing OS uses standard Google FRP; remove Google account in Settings before reset.",
+        "ar": "يستخدم نظام Nothing OS حماية Google FRP القياسية؛ أزل حساب جوجل قبل إعادة الضبط."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise MDM locks require IT administrator release.",
+        "ar": "تتطلب أقفال MDM تحريراً من مسؤول تقنية المعلومات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Original invoice with IMEI", "Government ID"],
+        "ar": ["فاتورة أصلية تتضمن IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Check Nothing warranty at support.nothing.tech.",
+        "ar": "تحقق من ضمان Nothing عبر support.nothing.tech."
+      },
+      "recovery_documentation": {
+        "en": "Nothing Support: support.nothing.tech.",
+        "ar": "دعم Nothing: support.nothing.tech."
+      },
+      "source_url": "https://support.nothing.tech/",
+      "last_verified_date": "2026-12-01"
+    },
+    {
+      "manufacturer": "TCL",
+      "slug": "tcl",
+      "official_support_url": "https://www.tcl.com/global/en/support",
+      "official_account_recovery_url": "https://accounts.google.com/signin/recovery",
+      "regional_service_directory": {
+        "Global": "https://www.tcl.com/global/en/support"
+      },
+      "google_frp_guidance": {
+        "en": "Use Google Account Recovery with the previous owner or contact TCL Support with proof of purchase.",
+        "ar": "استخدم استرداد حساب جوجل مع المالك السابق أو تواصل مع دعم TCL مع إثبات الشراء."
+      },
+      "oem_account_lock_guidance": {
+        "en": "Uses standard Google FRP; remove Google account in Settings before factory reset.",
+        "ar": "يستخدم حماية Google FRP القياسية؛ أزل حساب جوجل من الإعدادات قبل إعادة الضبط."
+      },
+      "enterprise_management_guidance": {
+        "en": "Enterprise/carrier locks require IT admin or carrier release.",
+        "ar": "تتطلب أقفال المؤسسات/شركات الاتصالات تحريراً من المسؤول أو شركة الاتصالات."
+      },
+      "ownership_proof_requirements": {
+        "en": ["Original receipt with IMEI", "Government ID"],
+        "ar": ["إيصال أصلي يتضمن IMEI", "هوية رسمية"]
+      },
+      "warranty_information": {
+        "en": "Check TCL warranty at tcl.com/global/en/support.",
+        "ar": "تحقق من ضمان TCL عبر tcl.com/global/en/support."
+      },
+      "recovery_documentation": {
+        "en": "TCL Mobile Support: tcl.com/global/en/support.",
+        "ar": "دعم هواتف TCL: tcl.com/global/en/support."
+      },
+      "source_url": "https://www.tcl.com/global/en/support",
+      "last_verified_date": "2026-12-01"
+    }
+  ]
+}
