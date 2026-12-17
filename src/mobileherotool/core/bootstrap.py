@@ -34,6 +34,8 @@ from mobileherotool.diagnostics.android_diagnostics import (
 from mobileherotool.diagnostics.lock_classification import LockClassificationEngine
 from mobileherotool.diagnostics.network_diagnostics import DefaultNetworkDiagnosticsService
 from mobileherotool.enterprise.service import EnterpriseRecoveryService
+from mobileherotool.firmware.inspector import DefaultFirmwareInspector
+from mobileherotool.licensing.service import DefaultLicenseManager
 from mobileherotool.plugins.registry import DefaultPluginRegistry
 from mobileherotool.recovery.knowledge_base import ManufacturerKnowledgeBase
 from mobileherotool.recovery.previous_owner_service import PreviousOwnerRecoveryService
@@ -45,6 +47,7 @@ from mobileherotool.recovery.verification_inspector import (
 from mobileherotool.recovery.workflow_service import DefaultRecoveryWorkflowService
 from mobileherotool.reporting.inspection_report import InspectionReportExporter
 from mobileherotool.reporting.lock_report import LockReportExporter
+from mobileherotool.reporting.report_center import UnifiedReportService
 from mobileherotool.repositories.audit_repository import SqlAlchemyAuditLogRepository
 from mobileherotool.repositories.catalog_repository import SqlAlchemyDeviceCatalogRepository
 from mobileherotool.repositories.recovery_repository import SqlAlchemyRecoveryCaseRepository
@@ -52,7 +55,11 @@ from mobileherotool.security.document_vault import DocumentVault
 from mobileherotool.services.catalog_service import DeviceCatalogService
 from mobileherotool.services.compatibility_engine import CompatibilityEngine
 from mobileherotool.services.device_service import DefaultDeviceService
+from mobileherotool.services.driver_manager import DriverManagerService
+from mobileherotool.services.help_center import HelpCenterService
+from mobileherotool.services.operation_engine import OperationEngine
 from mobileherotool.services.operation_orchestrator import DefaultOperationOrchestrator
+from mobileherotool.updates.service import DefaultUpdateManager
 
 
 @dataclass
@@ -151,6 +158,14 @@ def bootstrap_application(
         )
         container.register_instance(DefaultOperationOrchestrator, orchestrator)
 
+        operation_engine = OperationEngine(
+            compatibility_engine=compatibility_engine,
+            audit_repository=audit_repo,
+            logger=logger,
+        )
+        container.register_instance(OperationEngine, operation_engine)
+        shutdown_manager.register("operation_engine", operation_engine.shutdown)
+
         recovery_repo = SqlAlchemyRecoveryCaseRepository(db_manager)
         container.register_instance(SqlAlchemyRecoveryCaseRepository, recovery_repo)
 
@@ -195,6 +210,12 @@ def bootstrap_application(
         inspection_exporter = InspectionReportExporter()
         container.register_instance(InspectionReportExporter, inspection_exporter)
 
+        unified_reports = UnifiedReportService()
+        container.register_instance(UnifiedReportService, unified_reports)
+
+        help_center = HelpCenterService(knowledge_base=knowledge_base)
+        container.register_instance(HelpCenterService, help_center)
+
         backup_manager = DefaultBackupManager(
             db_manager=db_manager,
             vault=document_vault,
@@ -202,6 +223,14 @@ def bootstrap_application(
             audit_repository=audit_repo,
         )
         container.register_instance(DefaultBackupManager, backup_manager)
+
+        firmware_inspector = DefaultFirmwareInspector(
+            inventory_path=config_manager.settings.data_dir / "firmware_inventory.json",
+            catalog_repository=catalog_repo,
+            compatibility_engine=compatibility_engine,
+            audit_repository=audit_repo,
+        )
+        container.register_instance(DefaultFirmwareInspector, firmware_inspector)
 
         lock_engine = LockClassificationEngine(audit_repository=audit_repo)
         container.register_instance(LockClassificationEngine, lock_engine)
@@ -238,6 +267,15 @@ def bootstrap_application(
             audit_repository=audit_repo,
         )
         container.register_instance(AndroidUtilitiesService, android_utils)
+
+        driver_manager = DriverManagerService(usb_adapter=usb_adapter)
+        container.register_instance(DriverManagerService, driver_manager)
+
+        license_manager = DefaultLicenseManager()
+        container.register_instance(DefaultLicenseManager, license_manager)
+
+        update_manager = DefaultUpdateManager()
+        container.register_instance(DefaultUpdateManager, update_manager)
 
         network_diag = DefaultNetworkDiagnosticsService(
             transport_adapter=adb_adapter,

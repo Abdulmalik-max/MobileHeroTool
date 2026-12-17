@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import sys
 from datetime import date
 from pathlib import Path
 
@@ -10,8 +11,11 @@ from pydantic import BaseModel, Field, field_validator
 
 from mobileherotool.core.exceptions import ConfigurationError
 
+_MEIPASS = getattr(sys, "_MEIPASS", None)
 DEFAULT_KB_PATH = (
-    Path(__file__).resolve().parents[1] / "data" / "manufacturer_knowledge_base.json"
+    Path(_MEIPASS) / "mobileherotool" / "data" / "manufacturer_knowledge_base.json"
+    if _MEIPASS
+    else Path(__file__).resolve().parents[1] / "data" / "manufacturer_knowledge_base.json"
 )
 
 

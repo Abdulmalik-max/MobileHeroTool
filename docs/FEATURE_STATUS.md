@@ -21,6 +21,9 @@ This document tracks the current implementation status of all MobileHeroTool mod
 | Android & Network Diagnostics | `IMPLEMENTED` | `AndroidDiagnosticsService`, `DeviceInformationPage`, `NetworkToolsPage` (authorized ADB only) |
 | Android Utilities (Apps, Files, Settings, Logcat, Restart) | `IMPLEMENTED` | `AndroidUtilitiesService`, `AndroidUtilitiesPage` (path-validated, confirmation-gated) |
 | Backup & Restoration Management | `IMPLEMENTED` | `DefaultBackupManager`, `BackupRestorePage` (Fernet-encrypted, SHA-256 verified, compatibility-gated) |
-| Firmware & Partition Inspection | `NOT_AVAILABLE` | Interface contracts defined in `mobileherotool.firmware.interfaces` |
-| Licensing & Update Management | `NOT_AVAILABLE` | Interface contracts defined in `mobileherotool.licensing` and `mobileherotool.updates` |
+| Firmware & Partition Inspection | `IMPLEMENTED` | `DefaultFirmwareInspector`, `FirmwareManagerPage`, `PartitionInspectorPage` (5 formats, SHA-256, dry-run) |
+| Reporting Center (PDF, HTML, TXT, JSON in EN/AR) | `IMPLEMENTED` | `UnifiedReportService`, `ReportsPage` (6 report types x 4 formats) |
+| Help Center & Official Documentation | `IMPLEMENTED` | `HelpCenterService`, `HelpCenterPage` (8 topics + tracked OEM KB dates) |
+| Licensing & Update Management | `IMPLEMENTED` | `DefaultLicenseManager`, `MockProductBackendService`, `DefaultUpdateManager` (Ed25519 signed updates) |
+| Windows Driver Manager | `IMPLEMENTED` | `DriverManagerService`, `DriverManagerPage` (PnP status + official HTTPS OEM links only) |
 | FRP Bypass / Unauthorized Circumvention | `UNSUPPORTED` | Explicitly out of scope per security policy |

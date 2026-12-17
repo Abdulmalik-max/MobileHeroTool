@@ -128,8 +128,24 @@ class OperationRiskLevel(StrEnum):
     """Risk classification for security confirmation gates."""
 
     READ_ONLY = "READ_ONLY"
+    LOW_RISK = "LOW_RISK"
     STANDARD = "STANDARD"
+    MODIFYING = "MODIFYING"
     DESTRUCTIVE = "DESTRUCTIVE"
+    PROTECTED = "PROTECTED"
+
+
+class OperationExecutionState(StrEnum):
+    """Execution states for the central Operation Engine."""
+
+    QUEUED = "QUEUED"
+    VALIDATING = "VALIDATING"
+    RUNNING = "RUNNING"
+    SUCCEEDED = "SUCCEEDED"
+    FAILED = "FAILED"
+    CANCELLED = "CANCELLED"
+    TIMED_OUT = "TIMED_OUT"
+    BLOCKED = "BLOCKED"
 
 
 class CompatibilityStatus(StrEnum):

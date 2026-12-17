@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import sys
 from pathlib import Path
 
 from alembic import command
@@ -11,8 +12,10 @@ from mobileherotool.core.exceptions import MigrationError
 
 
 def get_alembic_root() -> Path:
-    """Resolve the repository/package root containing alembic.ini."""
-    # Check current working directory first, then walk up from this module
+    """Resolve the repository or PyInstaller bundle root containing alembic.ini."""
+    meipass = getattr(sys, "_MEIPASS", None)
+    if meipass and (Path(meipass) / "alembic.ini").exists():
+        return Path(meipass)
     cwd_ini = Path.cwd() / "alembic.ini"
     if cwd_ini.exists():
         return Path.cwd()

@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
+from datetime import date, datetime
 from typing import Literal
+
+from PySide6.QtCore import QLocale
 
 LanguageCode = Literal["en", "ar"]
 
@@ -59,6 +62,16 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "dashboard.frp_card": "FRP Diagnostics Engine",
         "dashboard.adapters_card": "Device Discovery (ADB/Fastboot/USB/Serial)",
         "dashboard.security_card": "Security & Audit Trail",
+        "reports.title": "Reports Center",
+        "reports.subtitle": "Generate localized English & Arabic reports in PDF, HTML, TXT, and JSON formats.",
+        "reports.type_label": "Report Type",
+        "reports.format_label": "Export Format",
+        "reports.language_label": "Report Language",
+        "reports.export_btn": "Export Report",
+        "help.title": "Help Center & Official Documentation",
+        "help.subtitle": "Official Google, OEM, diagnostic, backup, firmware, and troubleshooting guides with verification dates.",
+        "help.search_placeholder": "Search official guides or manufacturers...",
+        "help.verified_fmt": "Last Verified: {date} ({status})",
     },
     "ar": {
         "app.title": "MobileHeroTool",
@@ -112,6 +125,16 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "dashboard.frp_card": "محرك تشخيص قفل FRP",
         "dashboard.adapters_card": "اكتشاف الأجهزة (ADB/Fastboot/USB/Serial)",
         "dashboard.security_card": "الأمان وسجل التدقيق",
+        "reports.title": "مركز التقارير",
+        "reports.subtitle": "إنشاء تقارير مترجمة بالعربية والإنجليزية بصيغ PDF وHTML وTXT وJSON.",
+        "reports.type_label": "نوع التقرير",
+        "reports.format_label": "صيغة التصدير",
+        "reports.language_label": "لغة التقرير",
+        "reports.export_btn": "تصدير التقرير",
+        "help.title": "مركز المساعدة والوثائق الرسمية",
+        "help.subtitle": "أدلة جوجل والشركات المصنعة والتشخيص والنسخ الاحتياطي واستكشاف الأخطاء مع تواريخ التحقق.",
+        "help.search_placeholder": "ابحث في الأدلة الرسمية أو الشركات المصنعة...",
+        "help.verified_fmt": "آخر تحقق: {date} ({status})",
     },
 }
 
@@ -139,3 +162,21 @@ class Translator:
         if kwargs:
             return template.format(**kwargs)
         return template
+
+    def qt_locale(self) -> QLocale:
+        """Return QLocale for the active UI language."""
+        return (
+            QLocale(QLocale.Language.Arabic, QLocale.Country.SaudiArabia)
+            if self._language == "ar"
+            else QLocale(QLocale.Language.English, QLocale.Country.UnitedStates)
+        )
+
+    def format_number(self, value: int | float) -> str:
+        """Format numbers using the active locale (Arabic or English)."""
+        return self.qt_locale().toString(value)
+
+    def format_date(self, value: date | datetime) -> str:
+        """Format dates using the active locale."""
+        if isinstance(value, datetime):
+            return value.strftime("%Y-%m-%d %H:%M")
+        return value.strftime("%Y-%m-%d")

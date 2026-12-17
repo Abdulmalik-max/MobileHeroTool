@@ -31,19 +31,27 @@ from mobileherotool.diagnostics.android_diagnostics import (
 )
 from mobileherotool.diagnostics.lock_classification import LockClassificationEngine
 from mobileherotool.diagnostics.network_diagnostics import DefaultNetworkDiagnosticsService
+from mobileherotool.firmware.inspector import DefaultFirmwareInspector
 from mobileherotool.plugins.registry import DefaultPluginRegistry
 from mobileherotool.recovery.previous_owner_service import PreviousOwnerRecoveryService
 from mobileherotool.recovery.workflow_service import DefaultRecoveryWorkflowService
 from mobileherotool.reporting.lock_report import LockReportExporter
+from mobileherotool.reporting.report_center import UnifiedReportService
 from mobileherotool.repositories.audit_repository import SqlAlchemyAuditLogRepository
 from mobileherotool.services.device_service import DefaultDeviceService
+from mobileherotool.services.driver_manager import DriverManagerService
+from mobileherotool.services.help_center import HelpCenterService
 from mobileherotool.ui.android_pages import (
     AndroidUtilitiesPage,
     DeviceInformationPage,
     NetworkToolsPage,
 )
 from mobileherotool.ui.backup_page import BackupRestorePage
+from mobileherotool.ui.driver_manager_page import DriverManagerPage
+from mobileherotool.ui.firmware_pages import FirmwareManagerPage, PartitionInspectorPage
 from mobileherotool.ui.frp_diagnostics_page import FrpDiagnosticsPage
+from mobileherotool.ui.help_center_page import HelpCenterPage
+from mobileherotool.ui.reports_page import ReportsPage
 from mobileherotool.ui.i18n import LanguageCode, Translator
 from mobileherotool.ui.pages import (
     NAV_SECTIONS,
@@ -80,6 +88,10 @@ class MainWindow(QMainWindow):
         self._android_utils = context.container.resolve(AndroidUtilitiesService)
         self._network_diag = context.container.resolve(DefaultNetworkDiagnosticsService)
         self._backup_manager = context.container.resolve(DefaultBackupManager)
+        self._firmware_inspector = context.container.resolve(DefaultFirmwareInspector)
+        self._unified_reports = context.container.resolve(UnifiedReportService)
+        self._help_center = context.container.resolve(HelpCenterService)
+        self._driver_manager = context.container.resolve(DriverManagerService)
         self._discovered_endpoints: list[DeviceEndpoint] = []
 
         prefs = self._safe_load_preferences()
@@ -266,6 +278,27 @@ class MainWindow(QMainWindow):
                     parent=self._workspace_stack,
                 )
                 page = self._backup_page
+            elif spec.key == "firmware_manager":
+                if not hasattr(self, "_partition_page"):
+                    self._partition_page = PartitionInspectorPage(
+                        self._translator,
+                        parent=self._workspace_stack,
+                    )
+                self._firmware_page = FirmwareManagerPage(
+                    self._firmware_inspector,
+                    self._translator,
+                    on_partitions_loaded=self._partition_page.load_partitions,
+                    on_log=lambda msg: self._console.append_log(msg),
+                    parent=self._workspace_stack,
+                )
+                page = self._firmware_page
+            elif spec.key == "partition_inspector":
+                if not hasattr(self, "_partition_page"):
+                    self._partition_page = PartitionInspectorPage(
+                        self._translator,
+                        parent=self._workspace_stack,
+                    )
+                page = self._partition_page
             elif spec.key == "android_utilities":
                 self._utilities_page = AndroidUtilitiesPage(
                     self._android_diag,
@@ -291,6 +324,30 @@ class MainWindow(QMainWindow):
                     parent=self._workspace_stack,
                 )
                 page = self._history_page
+            elif spec.key == "reports":
+                self._reports_page = ReportsPage(
+                    self._context,
+                    self._unified_reports,
+                    self._translator,
+                    on_log=lambda msg: self._console.append_log(msg),
+                    parent=self._workspace_stack,
+                )
+                page = self._reports_page
+            elif spec.key == "tutorials":
+                self._help_page = HelpCenterPage(
+                    self._help_center,
+                    self._translator,
+                    parent=self._workspace_stack,
+                )
+                page = self._help_page
+            elif spec.key == "driver_manager":
+                self._driver_page = DriverManagerPage(
+                    self._driver_manager,
+                    self._translator,
+                    on_log=lambda msg: self._console.append_log(msg),
+                    parent=self._workspace_stack,
+                )
+                page = self._driver_page
             elif spec.key == "settings":
                 self._settings_page = SettingsPage(
                     self._context,
